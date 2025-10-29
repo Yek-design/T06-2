@@ -22,6 +22,7 @@ const drawScatterplot = (data) => {
 
     //Set up color scale
     colorScale
+        .domain(data.map(d => d.screenTech)) // Get unique screenTech values
         .range(d3.schemeCategory10); // Use a predefined color scheme
 
     //Draw circles
